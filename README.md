@@ -1,20 +1,29 @@
 # geekbench6-installer-linux
 One-click Geekbench 6 installer for Ubuntu and Debian x86_64 systems.
 
-Current GB6 version: **6.7.1**
-
 ## Installation
 
-Download the script and run:
+Download the script.
 
 ```bash
 curl -fL "https://raw.githubusercontent.com/leejy06/geekbench6-installer-linux/main/install-geekbench6.sh" -o install-geekbench6.sh
 ```
-Run the script:
+
+Run the installer to choose a release. Press Enter at the version prompt to use **6.7.1**.
+
 ```bash
 sudo bash install-geekbench6.sh
 ```
 
+To choose a release directly, pass its version number.
+
+```bash
+sudo bash install-geekbench6.sh 6.6.0
+```
+
+The installer includes SHA-256 checksums for **6.7.2**, **6.7.1**, **6.7.0**, **6.6.0**, and **6.5.0**. For a new install of an unlisted Geekbench 6 release, provide a trusted SHA-256 checksum for the official Linux x86_64 archive.
+
+Each version is installed under `/opt/geekbench6/<version>`. The `geekbench6` command runs the selected release.
 
 ## Disclaimer
 
