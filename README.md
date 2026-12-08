@@ -15,13 +15,11 @@ Run the installer to choose a release. Press Enter at the version prompt to use 
 sudo bash install-geekbench6.sh
 ```
 
-To choose a release directly, pass its version number.
+To choose a release directly, state its version number.
 
 ```bash
 sudo bash install-geekbench6.sh 6.6.0
 ```
-
-The installer includes SHA-256 checksums for **6.7.2**, **6.7.1**, **6.7.0**, **6.6.0**, and **6.5.0**. For a new install of an unlisted Geekbench 6 release, provide a trusted SHA-256 checksum for the official Linux x86_64 archive.
 
 Each version is installed under `/opt/geekbench6/<version>`. The `geekbench6` command runs the selected release.
 
